@@ -44,3 +44,10 @@
 
 ![](http://bass-fishing.info/image/bankmaster/2.jpg)
 
+### 開発手順
+* ツアー管理画面作成 (1day)
+* トーナメント管理画面作成 (1day)y
+* メンバー登録機能作成 (2day)
+* ライブウェル作成 (2day)
+* ライブウェル承認機能作成 (1day)
+* 成績機能作成 (3day)
