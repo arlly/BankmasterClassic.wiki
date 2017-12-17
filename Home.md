@@ -38,4 +38,9 @@
 |サイズ |size |サイズです。ｃｍ単位で0.1刻みです |
 |承認 |approval |初期値=0、承認後=1、投稿された写真が承認されているか。承認されたものが計上される。 |
 
+## ユースケース図
+
+![](http://bass-fishing.info/image/bankmaster/1.jpg)
+
+![](http://bass-fishing.info/image/bankmaster/2.jpg)
 
